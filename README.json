@@ -15,11 +15,11 @@
             "id": 146327667,
             "language": "Rust",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T01:58:00Z",
-            "open_issues": 2595,
+            "last_commit": "2026-11-29T04:34:59Z",
+            "open_issues": 2597,
             "owner": "vectordotdev",
             "repo": "vector",
-            "stars": 22998,
+            "stars": 23011,
             "topics": [
               "agent",
               "cloud-native",
@@ -59,7 +59,7 @@
             "open_issues": 65,
             "owner": "pest-parser",
             "repo": "pest",
-            "stars": 5425,
+            "stars": 5426,
             "topics": [
               "parsing",
               "peg",
@@ -84,7 +84,7 @@
             "open_issues": 8,
             "owner": "yoav-lavi",
             "repo": "melody",
-            "stars": 4739,
+            "stars": 4740,
             "topics": [
               "compiler",
               "language",
@@ -114,7 +114,7 @@
             "open_issues": 9,
             "owner": "Keats",
             "repo": "tera",
-            "stars": 4357,
+            "stars": 4358,
             "topics": [
               "django",
               "jinja2",
@@ -302,11 +302,11 @@
             "id": 851960895,
             "language": "Rust",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T21:13:47Z",
+            "last_commit": "2026-11-29T17:43:16Z",
             "open_issues": 6,
             "owner": "ad-si",
             "repo": "Woxi",
-            "stars": 994,
+            "stars": 996,
             "topics": [
               "algebra",
               "arithmetic",
@@ -408,8 +408,8 @@
             "id": 138438266,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-21T10:00:15Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-29T13:28:39Z",
+            "open_issues": 7,
             "owner": "callum-oakley",
             "repo": "json5-rs",
             "stars": 253,
@@ -937,7 +937,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:54:32.652Z",
+    "last_updated": "2026-11-29T23:17:07.762Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources, projects, and tools using or for the pest parser generator in Rust",
